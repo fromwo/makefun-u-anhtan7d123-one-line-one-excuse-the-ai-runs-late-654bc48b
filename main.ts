@@ -1,3 +1,6 @@
+// One Line, One Excuse: The AI Runs Late.
+// Writes a single one-line excuse to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
+// Deterministic: no network, no randomness, no environment input besides the output dir.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
